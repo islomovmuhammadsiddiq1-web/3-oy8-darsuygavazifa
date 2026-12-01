@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Dashboard</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>Users</h2>
+
+            <div class="nav-links">
+                <a href="#">Students</a>
+                <a href="#">Users</a>
+                <button id="themeToggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <div class="header">
+            <div>
+                <h1>Users</h1>
+                <p>Manage your users in one place</p>
+            </div>
+
+            <button class="add-btn" id="addUserBtn">
+                + Add User
+            </button>
+        </div>
+
+        <div class="users-grid" id="usersList"></div>
+
+    </main>
+
+    <div class="modal" id="userModal">
+
+        <div class="modal-content">
+
+            <h2 id="modalTitle">Add User</h2>
+
+            <form id="userForm">
+
+                <input type="hidden" id="userId">
+
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter name" required>
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter email" required>
+
+                <label>Role</label>
+                <select id="role">
+                    <option value="Admin">Admin</option>
+                    <option value="User">User</option>
+                    <option value="Moderator">Moderator</option>
+                </select>
+
+                <label>Status</label>
+                <select id="status">
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+
+                <div class="modal-buttons">
+                    <button type="button" class="cancel-btn" id="cancelBtn">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="save-btn">
+                        Save User
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="./app.js"></script>
+    <script type="module" src="./data.js"></script>
+
+</body>
+</html>
